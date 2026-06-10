@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Atendimento Online</title>
+</head>
+<body>
+    <h1>Atendimento Online</h1>
+
+    <form>
+        <label>Nome Completo:</label><br>
+        <input type="text" required><br><br>
+
+        <label>E-mail:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Telefone:</label><br>
+        <input type="tel"><br><br>
+
+        <label>Tipo de Atendimento:</label><br>
+        <select>
+            <option>Dúvida</option>
+            <option>Reclamação</option>
+            <option>Sugestão</option>
+        </select><br><br>
+
+        <label>Prioridade:</label><br>
+        <input type="radio" name="prioridade"> Baixa
+        <input type="radio" name="prioridade"> Média
+        <input type="radio" name="prioridade"> Alta
+        <br><br>
+
+        <label>Descrição Detalhada:</label><br>
+        <textarea rows="5" cols="40"></textarea><br><br>
+
+        <label>Anexo:</label><br>
+        <input type="file"><br><br>
+
+        <input type="checkbox">
+        Autorizo contato
+        <br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
